@@ -1,21 +1,17 @@
-# Python_PDF
-Convert and merge PDF Files
-Création d'un fichier pdf a partir de plusieurs fichiers pdf existant (fusionner les fichiers PDF)
-il faut donner un ordre alphabétique ou numérique afin d'avoir le bon ordre dans le fichier final.
-Coller le script dans le même répertoire que les fichier PDF a merger
-Le fichier de sortie portera le nom de merged.pdf
+# Fusion de fichiers PDF
 
-############ procedure: 
-copie le script 
-Ouvre un editeur de text (Notepade++)
-aller a la ligne 33 du script             directory = r'C:/Users/.....'  
-Coller le chemin de votre repertoire ou se trouve les PDF
-enregister le script dans votre repertoire ou se trouve les PDF avec une extention .py (OutilsDeMerge.py)
-double click sur le fichier qui porte le script 
-Voila !!!  un ficher sera generer 
+Script Python qui fusionne tous les PDF d'un dossier en un seul fichier `merged.pdf`.
 
-si des erreurs !! 
+- Tri naturel des noms : `2.pdf` passe avant `10.pdf`
+- Peut être relancé : l'ancien `merged.pdf` n'est pas repris dans la fusion
 
-installer python et PIP : voir sur internet 
-installer natsort  : pip install natsort
-installer PyPDF2 : pip install PyPDF2
+## Utilisation
+
+```bash
+pip install pypdf natsort
+python fusion_pdf.py
+```
+
+1. Copier `fusion_pdf.py` dans le dossier qui contient les PDF.
+2. Nommer les fichiers dans l'ordre voulu (`1.pdf`, `2.pdf`…).
+3. Lancer le script : `merged.pdf` est créé dans le même dossier.
